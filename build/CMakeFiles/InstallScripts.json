@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/skyoker/Documents/code/atom-sim/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,3 @@
+/home/skyoker/Documents/code/atom-sim/build/CMakeFiles/openglcppviewer.dir
+/home/skyoker/Documents/code/atom-sim/build/CMakeFiles/edit_cache.dir
+/home/skyoker/Documents/code/atom-sim/build/CMakeFiles/rebuild_cache.dir
